@@ -26,7 +26,7 @@
 #                   silence-gated Output::Idle completion arm can never fire and
 #                   the wait rides to the watchdog (the #81 hard-timeout repro).
 #
-# Dash-safe (CI shell is dash, see CLAUDE.md): multibyte glyphs are written
+# Dash-safe (CI shell is dash, see AGENTS.md): multibyte glyphs are written
 # LITERALLY, never as \xHH byte escapes; no bashisms.
 
 delay_ms=${REPLY_DELAY_MS:-400}
